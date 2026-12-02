@@ -12,9 +12,9 @@
 
 [rewrite_local]
 # 获取慢慢买 CK（拿到一次 CK 后可注释此行）
-^https?:\/\/apapia-sqk-weblogic\.manmanbuy\.com\/baoliao\/center\/menu url script-request-body https://raw.githubusercontent.com/你的用户名/你的仓库名/main/jd_price.js
+^https?:\/\/apapia-sqk-weblogic\.manmanbuy\.com\/baoliao\/center\/menu url script-request-body https://raw.githubusercontent.com/urnuts/haproxy/refs/heads/main/nt/ox/jd_price.js
 # 京东商品图文详情注入历史价格表
-^https:\/\/in\.m\.jd\.com\/product\/graphext\/\d+\.html url script-response-body https://raw.githubusercontent.com/你的用户名/你的仓库名/main/jd_price.js
+^https:\/\/in\.m\.jd\.com\/product\/graphext\/\d+\.html url script-response-body https://raw.githubusercontent.com/urnuts/haproxy/refs/heads/main/nt/ox/jd_price.js
 
 [mitm]
 hostname = in.m.jd.com, apapia-sqk-weblogic.manmanbuy.com
