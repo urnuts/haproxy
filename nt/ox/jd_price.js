@@ -4,11 +4,10 @@
  * 适配版本：京东 App V15+（拦截图文详情 H5 页，不碰 api.m.jd.com，不影响入会开卡）
  * 2026-12-02自制
  * 【自托管使用说明】
- * 1. 将本文件上传到你自己的 GitHub 仓库（如 jd_price.js）
- * 2. 将下方两行规则里的占位链接替换为本文件在你仓库里的实际 Raw 链接
- * 3. 在 Quantumult X 的 [rewrite_remote] 中订阅本文件 Raw 链接，并设置 opt-parser=true, enabled=true
- * 4. 打开「慢慢买」App → 点底部「我的」，弹出「慢慢买 CK 获取成功」后即可在京东商品页下拉「图文详情」查看历史价格
- *    （拿到 CK 后可把下面获取 CK 那一行加 # 注释掉，减少不必要的 MitM）
+ *  在 Quantumult X 的 [rewrite_remote] 中订阅本文件 Raw 链接，并设置 opt-parser=true, enabled=true
+ * 在原有 hostname 后面追加这两个域名即可（拿到 CK 后可删掉 apapia-sqk-weblogic.manmanbuy.com）
+hostname = ..., in.m.jd.com, apapia-sqk-weblogic.manmanbuy.com
+ * 打开「慢慢买」App → 点底部「我的」，弹出「慢慢买 CK 获取成功」后即可在京东商品页下拉「图文详情」查看历史价格
 
 [rewrite_local]
 # 获取慢慢买 CK（拿到一次 CK 后可注释此行）
